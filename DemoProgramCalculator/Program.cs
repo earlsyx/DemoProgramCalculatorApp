@@ -17,6 +17,8 @@ public sealed class EarlSyxCoolCalculator
         Dictionary<string, string> supportedOperators = new()
         {
             { "+", "Add" },
+            { "-", "Substraction" },
+            { "*", "Multiply" },
             { "/", "Divide" }
         };
 
@@ -71,6 +73,8 @@ public sealed class EarlSyxCoolCalculator
                 result = operatorChoice switch
                 {
                     "+" => firstNumber + secondNumber,
+                    "-" => firstNumber - secondNumber,
+                    "*" => firstNumber * secondNumber,
                     "/" => firstNumber / secondNumber,
                     _ => throw new NotSupportedException(
                         $"Arithmetic is not currently supported " +
@@ -94,7 +98,7 @@ public sealed class EarlSyxCoolCalculator
 
         }
 
-        
+
 
     }
 }
